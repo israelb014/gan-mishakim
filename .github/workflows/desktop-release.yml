@@ -38,6 +38,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 1
           name: gan-mishakim-setup
           # latest.yml + .blockmap let the installed app update itself (electron-updater)
           path: |
@@ -78,6 +79,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 1
           name: gan-mishakim-deb
           path: desktop/dist/gan-mishakim_amd64.deb
           if-no-files-found: error
